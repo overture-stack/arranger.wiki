@@ -5,4 +5,4 @@ While it is critical for developers to have control of any system, the ultimate 
 As of `0.4.0`, Arranger assumes that:
 
 * you will, at some point, have the URI(s) for elasticsearch cluster
-* you can host a NodeJS server that has read access to said cluster
+* you can host a NodeJS server that has read access to that cluster
